@@ -1,0 +1,7 @@
+casa = float(input('Qual o valor da casa? '))
+sal = float(input('Qual é o salario do comprador? '))
+anos = int(input('Em quantos anos será pago? '))
+porc = sal * 0.30
+parc = (casa / anos) / 12
+if sal >= parc: 
+print(f'Com seu financiamento de {anos} anos, seu salario de R$ {sal} as parcelade de R$ {parc} são m enores que 30% porcento d')

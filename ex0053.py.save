@@ -1,0 +1,4 @@
+frase = str(input('Digite uma frase: '))
+space = frase.count(' ')
+for c in range(, space )
+

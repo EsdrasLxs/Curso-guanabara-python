@@ -1,0 +1,13 @@
+import math
+num = int(input('Digite um numero inteiro: '))
+raiz = int(math.sqrt(num))
+print(f'raiz quadrada de {num}: {int(raiz)}')
+
+if num == 1:
+    print(f'{num} não é primo')
+elif raiz < 2: 
+    print(f'{num} é primo')
+elif raiz >= 2:
+    for c in range(2, raiz + 1):
+        print(f'O resto da divisão de {num} e {c}: {num % c}')
+        resto = resto += 

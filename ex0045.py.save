@@ -1,0 +1,3 @@
+from random import choices
+jokenpo = [Pedra, Papel, Tesoura]
+print()

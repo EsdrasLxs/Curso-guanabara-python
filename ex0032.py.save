@@ -1,0 +1,3 @@
+ano = str(input('Qual o ano? '))
+if ano[2:] == '00':
+    

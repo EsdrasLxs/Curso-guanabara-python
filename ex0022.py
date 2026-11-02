@@ -1,0 +1,5 @@
+nome = input('Digite um nome completo: ')
+print(f'Nome com todas maiusculas: {nome.upper()}')
+print(f'Nome com todas minusculas: {nome.lower()}')
+print(f'Numero de letras sem contar espaços: {len(nome) - nome.count(' ')}')
+print(f'Quantas letras tem o primeiro nome: {len(nome.split()[0])}')

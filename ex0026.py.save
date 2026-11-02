@@ -1,0 +1,5 @@
+frase = input('Digite uma frase: ')
+print(f'A letra A aparece {frase.count('a')} vezes nessa frase')
+frasesplit = frase.split()
+print(f'A letra A aparece pela primeira vez na posicão: {frasesplit[0].find('a')}')
+print(f'A ')

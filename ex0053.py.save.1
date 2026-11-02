@@ -1,0 +1,13 @@
+frase = str(input('Digite uma frase: '))
+space = frase.count(' ')
+print(space)
+if space == 0:
+    contra = frase[::-1]
+    if contra == frase:
+        print(f'A Frase {frase} é um palindromo')
+    elif contra != frase:
+        print(f'A Frase {frase} não é um palindromo')
+elif space != 0:
+    for c in range(space):
+        spaceex = frase.find(' ')
+        print((
