@@ -1,0 +1,8 @@
+import random 
+numrobo = random.randint(1, 10)
+numhuman = int(input('Digite um numero inteiro de 1 a 10: '))
+while numrobo != numhuman:
+    print(f'Você errou! O numero da maquina foi {numrobo}, e o seu foi {numhuman} ')
+    numrobo = random.randint(1, 10)
+    numhuman = int(input('Tente novamente! Digite outro numero: '))     
+Print

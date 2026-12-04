@@ -1,0 +1,7 @@
+num1 = int('Digite um numero: ')
+num2 = int('Digite o numero de termos que voce quer: ')
+c = 0
+while c < num2:
+
+
+c += 1

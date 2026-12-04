@@ -1,0 +1,6 @@
+valor = int(input('Qual o valor a ser sacado? R$ '))
+for c in range(0,1):
+    nota50 = int(valor / 50)
+    restante = valor - (50 * nota50)
+    if restante == 0:
+    bm8print(f'Serão {nota50} notas de R$ 50')

@@ -1,0 +1,5 @@
+num1 = float(int('Digite um numero: '))
+num2 = float(int('Digite outro numero: '))
+print('[1]somar')
+print('[2]Multiplicar')
+print('[3]')
